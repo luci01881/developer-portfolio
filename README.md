@@ -45,7 +45,7 @@ This is a single-file portfolio — no build step, no npm install, no dependenci
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/portfolio.git
+git clone https://github.com/luci01881/portfolio.git
 
 # Open directly in browser
 open index.html
