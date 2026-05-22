@@ -73,12 +73,12 @@ All personal data is in plain HTML — just find and replace:
 
 | Placeholder | Replace with |
 |---|---|
-| `John Doe` | Your name |
+| `Ufuk Ugur` | Your name |
 | `Istanbul, TR` | Your location |
-| `hello@johndoe.dev` | Your email |
-| `github.com/johndoe` | Your GitHub |
-| `linkedin.com/in/johndoe` | Your LinkedIn |
-| `twitter.com/johndoe` | Your Twitter / X |
+| `hello@ufukugut.dev` | Your email |
+| `github.com/luci01881` | Your GitHub |
+| `linkedin.com/` | Your LinkedIn |
+| `twitter.com/` | Your Twitter / X |
 | Project cards | Your actual projects |
 | Timeline items | Your experience |
 | Stat numbers | Your real numbers |
@@ -125,7 +125,6 @@ MIT — do whatever you want with it. A star ⭐ is appreciated but not required
 
 <p align="center">
   Built with obsessive attention to detail · No frameworks · No excuses
-  <br><br>
-  <a href="https://YOUR_USERNAME.github.io/portfolio">Live Demo</a> ·
-  <a href="mailto:hello@johndoe.dev">Contact</a>
+  <br><br> ·
+  <a href="mailto:ufukugur1283@gmail.com">Contact</a>
 </p>
